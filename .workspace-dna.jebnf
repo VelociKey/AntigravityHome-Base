@@ -1,0 +1,7 @@
+# Workspace DNA (.workspace-dna.jebnf)
+WorkspaceDNA {
+    ID = "AntigravityHome-Base";
+    Role = "The Sovereign Root Anchor";
+    Mandates = ["Protocol v2.1", "Taxonomic Isolation"];
+    Owner = "VelociKey";
+}
